@@ -1,0 +1,10 @@
+Option 1: Pseudocode Print Individual Name and Address Information
+
+START
+    DISPLAY Firstname
+    DISPLAY Lastname
+    DISPLAY Streetinfo
+    DISPLAY City
+    DISPLAY ZIP 
+
+END
