@@ -1,0 +1,43 @@
+Create a program that will calculate the weekly average tax withholding for a customer given the following weekly income guidelines:
+
+Income less than $500: tax rate 10%
+Incomes greater than/equal to $500 and less than $1500: tax rate 15%
+Incomes greater than/equal to $1500 and less than $2500: tax rate 20%
+Incomes greater than/equal to $2500: tax rate 30%
+
+Compile and submit your pseudocode, source code, 
+and screenshots of the application executing the application, 
+the results and GIT repository in a single document.
+
+
+START
+
+    //Variable Declaration
+    DECLARE weeklyIncome AS DOUBLE
+    DECLARE taxRate AS DOUBLE
+    DECLARE taxWithholding AS DOUBLE
+
+    //Collect User Input
+    PRINT "Please Enter your weekly income: "
+    INPUT weeklyIncome
+
+    //If-else Ladder for Different Tax Rates
+    IF weeklyIncome < 500 THEN
+        SET taxRate = 0.10
+    ELSE IF weeklyIncome >= 500 AND weeklyIncome < 1500 THEN
+        SET taxRate = 0.15
+    ELSE IF weeklyIncome >= 1500 AND weeklyIncome < 2500 THEN
+        SET taxRate = 0.20
+    ELSE
+        SET taxRate = 0.30
+    END IF
+
+    //Tax Withholding Calculation
+    SET taxWithholding = weeklyIncome * taxRate
+
+    //Display Results
+    PRINT "Weekly Income: $", weeklyIncome
+    PRINT "Tax Rate: ", taxRate * 100, "%"
+    PRINT "Weekly Tax Withholding: $", taxWithholding
+
+END
