@@ -8,3 +8,49 @@ Ask the user to enter the values, then print the following data:
 Compile and submit your pseudocode, source code, and screenshots of the application 
 executing the application, the results and GIT repository in a single document.
 
+START
+
+    //Variable Declaration
+    DECLARE Grade AS DOUBLE
+    DECLARE Total AS DOUBLE
+    DECLARE Max AS DOUBLE
+    DECLARE Min AS DOUBLE
+    DECLARE Avg AS DOUBLE
+
+    PRINT "Grade Statistics Calculator"
+
+    //FOR Loop to calculate total of 10 grades
+    //Find Min, Max
+
+    FOR i = 1 to 10
+        PRINT "Enter Grade: " + i
+        INPUT grade
+        Total += grade
+        IF i == 0
+            max = Grade
+            min = Grade
+        ELSE IF Grade > Max
+            Max = Grade
+        ELSE IF Grade < Min
+            Min = grade
+        END IF
+    END FOR
+
+    avg = total / 10
+
+    DISPLAY "Average Grade" + avg
+    DISPLAY "Max Grade " + max
+    DISPLAY "Minimum Grade: + min
+END
+
+
+
+
+
+
+
+
+
+
+
+END
