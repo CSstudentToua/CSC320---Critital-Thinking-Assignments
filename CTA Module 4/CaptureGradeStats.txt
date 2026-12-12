@@ -11,10 +11,10 @@ executing the application, the results and GIT repository in a single document.
 START
 
     //Variable Declaration
-    DECLARE Grade AS DOUBLE
-    DECLARE Total AS DOUBLE
-    DECLARE Max AS DOUBLE
-    DECLARE Min AS DOUBLE
+    DECLARE Grade AS DOUBLE 
+    DECLARE Total AS DOUBLE Set to 0
+    DECLARE Max AS DOUBLE Set to 0
+    DECLARE Min AS DOUBLE Set to 0
     DECLARE Avg AS DOUBLE
 
     PRINT "Grade Statistics Calculator"
