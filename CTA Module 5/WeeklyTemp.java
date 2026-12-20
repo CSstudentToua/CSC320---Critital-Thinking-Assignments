@@ -50,7 +50,7 @@ public class WeeklyTemp {
 
             weeklyAvg = total / temps.size();
 
-            System.out.printf("Weekly Average: %.2f F%n", weeklyAvg);
+            System.out.printf("Weekly Average: %.2f Degrees Fahrenheit%n", weeklyAvg);
 
         } else {
 
@@ -66,7 +66,7 @@ public class WeeklyTemp {
 
             //Check for invalid input
             if (!found) {
-                System.out.println("Invalid input.");
+                System.out.println("Invalid input. Please either a weekday or \"week\"");
             }
         }
     }

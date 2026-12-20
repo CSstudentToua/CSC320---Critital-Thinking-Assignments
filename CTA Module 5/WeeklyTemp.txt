@@ -60,7 +60,7 @@ BEGIN
 
         //Check for invalid input
         IF found = false THEN
-            DISPLAY "Invalid input."
+            DISPLAY "Invalid input. Please either a weekday or week"
         END IF
 
     END IF
