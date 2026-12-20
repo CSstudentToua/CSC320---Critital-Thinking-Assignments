@@ -6,7 +6,7 @@ public class WeeklyTemp {
 
         Scanner keyboard = new Scanner(System.in);
 
-        // Declare ArrayLists
+        //Declare ArrayLists
         ArrayList<String> days = new ArrayList<>();
         ArrayList<Double> temps = new ArrayList<>();
 
