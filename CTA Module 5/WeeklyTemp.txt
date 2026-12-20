@@ -1,0 +1,68 @@
+Option #1: Get Weekly Temperatures
+Develop a Java program that will store data in the form of daily average temperatures for one week. 
+Store the day and average temperature in two different arraylists. 
+Your program should prompt the user for the day of the week (Monday through Sunday) 
+and display both the day and temperature for each day. If "week" is entered, 
+the output for your program should provide the temperature for each day and the weekly average. 
+Use the looping and decision constructs in combination with the arrays to complete this assignment.
+
+BEGIN
+
+    CREATE Scanner keyboard
+
+    //Declare ArrayLists
+    DECLARE ArrayList of Strings days
+    DECLARE ArrayList of Doubles temps
+
+    //Add average daily temperatures to temps ArrayList
+    ADD 31.5, 28.0, 30.5, 32.0, 27.5, 24.0, 35.0 to temps
+
+    //Add days of the week to days ArrayList
+    ADD Monday, Tuesday, Wednesday, Thursday,
+        Friday, Saturday, Sunday to days
+
+    //Variable declaration
+    DECLARE String input
+    DECLARE Double total = 0
+    DECLARE Double weeklyAvg
+    DECLARE Boolean found = false
+
+    //User input
+    DISPLAY "----- Weekly Temperature Program in Fahrenheit -----"
+    DISPLAY "Please enter a day of the week or 'week':"
+    INPUT input
+
+    //Display weekly temperatures and average
+    IF input equals "week" (ignore case) THEN
+
+        FOR i = 0 TO days.size() - 1
+            DISPLAY days[i] + ": " + temps[i] + " Degrees Fahrenheit"
+            total = total + temps[i]
+        END FOR
+
+        weeklyAvg = total / temps.size()
+
+        DISPLAY "Weekly Average: " + weeklyAvg
+            formatted to two decimal places + " F"
+
+    ELSE
+
+        //Search for the requested day
+        FOR i = 0 TO days.size() - 1
+
+            IF input equals days[i] (ignore case) THEN
+                DISPLAY days[i] + ": " + temps[i] + " Degrees Fahrenheit"
+                found = true
+                BREAK
+            END IF
+
+        END FOR
+
+        //Check for invalid input
+        IF found = false THEN
+            DISPLAY "Invalid input."
+        END IF
+
+    END IF
+
+END
