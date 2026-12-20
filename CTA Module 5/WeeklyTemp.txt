@@ -29,7 +29,7 @@ BEGIN
 
     //User input
     DISPLAY "----- Weekly Temperature Program in Fahrenheit -----"
-    DISPLAY "Please enter a day of the week or 'week':"
+    DISPLAY "Please enter a day of the week or "week":"
     INPUT input
 
     //Display weekly temperatures and average
