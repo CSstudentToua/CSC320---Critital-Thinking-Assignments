@@ -1,0 +1,68 @@
+//Global
+//private variables
+DECLARE private int square_feet
+DECLARE private String address
+DECLARE private String city
+DECLARE private String state
+DECLARE private int zip_code
+DECLARE private String Model_name
+DECLARE private String sale_status
+
+//Parameterized constructor
+public Home(int square_feet, String address, String city, String state, int zip_code, String Model_name, String sale_status)
+
+    TRY
+        Assign all entered values to their corresponding private variables
+    CATCH Exception
+        DISPLAY "Failed to initialize home."
+    END TRY
+
+
+//Add home information, requires all home information
+public String addHome(int square_feet, String address, String city, String state, int zip_code, String Model_name, String sale_status)
+
+    TRY
+        IF square_feet and zip_code are greater than 0 AND address, city, state, and Model_name are not empty AND sale_status is sold, available, or under contract
+                Assign entered values to private variables
+                RETURN "Home added."
+        ELSE
+            RETURN "Invalid home information."
+        END IF
+    CATCH Exception
+        RETURN "Failed to add home."
+    END TRY
+
+
+//Remove home information, requires model name, address and zip code
+public String removeHome(String Model_name, String address, int zip_code)
+
+    TRY
+        IF entered Model_name, address, and zip_code match stored values AND stored address is not empty
+                Set all private String variables to ""
+                Set all private int variables to 0
+                RETURN "Home removed."
+        ELSE
+            RETURN "Home information does not match."
+        END IF
+    CATCH Exception
+        RETURN "Failed to remove home."
+    END TRY
+
+
+//Update home information, requires all home information
+public String updateHome(int square_feet, String address, String city, String state, int zip_code, String Model_name, String sale_status)
+
+    TRY
+        IF stored address is not empty
+            IF square_feet and zip_code are greater than 0 AND address, city, state, and Model_name are not empty AND sale_status is sold, available, or under contract
+                    Update private variables with entered values
+                    RETURN "Home updated."
+            ELSE
+                RETURN "Invalid home information."
+            END IF
+        ELSE
+            RETURN "Home does not exist."
+        END IF
+    CATCH Exception
+        RETURN "Failed to update home."
+    END TRY

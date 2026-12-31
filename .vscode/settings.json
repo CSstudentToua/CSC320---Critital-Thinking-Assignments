@@ -1,0 +1,7 @@
+{
+    "java.project.sourcePaths": [
+        "Module 6 Portfolio Milestone"
+    ],
+    "java.project.outputPath": "bin",
+    "java.autobuild.enabled": true
+}
