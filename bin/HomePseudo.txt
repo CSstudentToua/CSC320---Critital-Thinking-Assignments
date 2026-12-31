@@ -66,3 +66,19 @@ public String updateHome(int square_feet, String address, String city, String st
     CATCH Exception
         RETURN "Failed to update home."
     END TRY
+
+
+//List home inventory
+public String[] listHome()
+
+    TRY
+        IF stored address is not empty
+            String array containing all seven private variables
+                with their corresponding labels
+            RETURN array
+        ELSE
+            RETURN array containing "Home does not exist."
+        END IF
+    CATCH Exception
+        RETURN array containing "Failed to list home."
+    END TRY

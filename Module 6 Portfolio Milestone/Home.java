@@ -1,6 +1,6 @@
 public class Home {
-    //Global
-    //private variables
+    // Global
+    // private variables
     private int square_feet;
     private String address;
     private String city;
@@ -10,8 +10,12 @@ public class Home {
     private String sale_status;
 
     public static void main(String[] args) {
-        //Test methods
-        // Home mansion = new Home(1000, "400 street lane", "Pegasus", "WI", 54660, "Large", "available");
+        // Test methods
+        // Home mansion = new Home(1000, "400 street lane", "Pegasus", "WI", 54660,
+        // "Large", "available");
+
+        // Home mansion2 = new Home(1003, "405 street lane", "Pegasuss", "MN", 54650,
+        // "Medium", "sold");
 
         // System.out.println("Test RemoveHome with unmatching information");
         // System.out.println(mansion.removeHome("Large", "401 Street Lane", 54660));
@@ -23,17 +27,28 @@ public class Home {
 
         // //addHome
         // System.out.println("Test AddHome");
-        // System.out.println(mansion.addHome(2000, "401 Broadway Ave N", "Pegasus", "WI", 54660, "Large", "available"));
+        // System.out.println(mansion.addHome(2000, "401 Broadway Ave N", "Pegasus",
+        // "WI", 54660, "Large", "available"));
         // System.out.println("--------------");
 
         // //updateHome
         // System.out.println("Test UpdateHome");
-        // System.out.println(mansion.updateHome(2000, "406 Broadwave Ave N Unit 102", "Pegasus", "WI", 54660, "Large", "sold"));
+        // System.out.println(mansion.updateHome(2000, "406 Broadwave Ave N Unit 102",
+        // "Pegasus", "WI", 54660, "Large", "sold"));
         // System.out.println("--------------");
+
+        // Test listHome
+        // System.out.println("Test ListHome");
+        // for (String houseInfo : mansion.listInventory()) {
+        //     System.out.println(houseInfo);
+        // }
+        // System.out.println("--------------");
+
     }
 
-    //Parameterized constructor
-    public Home(int square_feet, String address, String city, String state, int zip_code, String Model_name, String sale_status) {
+    // Parameterized constructor
+    public Home(int square_feet, String address, String city, String state, int zip_code, String Model_name,
+            String sale_status) {
 
         try {
             this.square_feet = square_feet;
@@ -49,15 +64,15 @@ public class Home {
         }
     }
 
-
-    //addHome, RemoveHome, UpdateHome Methods
-    //Add home information, requires all home information
-    public String addHome(int square_feet, String address, String city, String state, int zip_code, String Model_name, String sale_status) {
+    // addHome, RemoveHome, UpdateHome Methods
+    // Add home information, requires all home information
+    public String addHome(int square_feet, String address, String city, String state, int zip_code, String Model_name,
+            String sale_status) {
 
         try {
             if (square_feet > 0 && !address.isEmpty() && !city.isEmpty()
-                            && !state.isEmpty() && zip_code > 0 && !Model_name.isEmpty()
-                            && (sale_status.equalsIgnoreCase("sold")
+                    && !state.isEmpty() && zip_code > 0 && !Model_name.isEmpty()
+                    && (sale_status.equalsIgnoreCase("sold")
                             || sale_status.equalsIgnoreCase("available")
                             || sale_status.equalsIgnoreCase("under contract"))) {
 
@@ -79,8 +94,7 @@ public class Home {
         }
     }
 
-
-    //Remove home information, requires model name, address and zip code
+    // Remove home information, requires model name, address and zip code
     public String removeHome(String Model_name, String address, int zip_code) {
 
         try {
@@ -105,9 +119,9 @@ public class Home {
         }
     }
 
-
-    //Update home information, requires all home information
-    public String updateHome(int square_feet, String address, String city, String state, int zip_code, String Model_name, String sale_status) {
+    // Update home information, requires all home information
+    public String updateHome(int square_feet, String address, String city, String state, int zip_code,
+            String Model_name, String sale_status) {
 
         try {
             if (!this.address.isEmpty()) {
@@ -115,8 +129,8 @@ public class Home {
                 if (square_feet > 0 && !address.isEmpty() && !city.isEmpty()
                         && !state.isEmpty() && zip_code > 0 && !Model_name.isEmpty()
                         && (sale_status.equalsIgnoreCase("sold")
-                        || sale_status.equalsIgnoreCase("available")
-                        || sale_status.equalsIgnoreCase("under contract"))) {
+                                || sale_status.equalsIgnoreCase("available")
+                                || sale_status.equalsIgnoreCase("under contract"))) {
 
                     this.square_feet = square_feet;
                     this.address = address;
@@ -140,5 +154,30 @@ public class Home {
         }
     }
 
+    // List home inventory
+    public String[] listInventory() {
+
+        try {
+            if (!this.address.isEmpty()) {
+
+                String[] homeInfo = {
+                        "Square Feet: " + square_feet,
+                        "Address: " + address,
+                        "City: " + city,
+                        "State: " + state,
+                        "Zip Code: " + zip_code,
+                        "Model Name: " + Model_name,
+                        "Sale Status: " + sale_status
+                };
+
+                return homeInfo;
+            } else {
+                return new String[] { "Home does not exist." };
+            }
+
+        } catch (Exception e) {
+            return new String[] { "Failed to list home." };
+        }
+    }
 
 }
