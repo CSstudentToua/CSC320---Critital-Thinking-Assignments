@@ -69,7 +69,7 @@ public String updateHome(int square_feet, String address, String city, String st
 
 
 //List home inventory
-public String[] listHome()
+public String[] listInventory()
 
     TRY
         IF stored address is not empty
